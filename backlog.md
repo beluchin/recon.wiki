@@ -1,4 +1,5 @@
 * ~~No config | no data (only keys) | output workbook presence | bus logic~~
+* no config | no data | duplicate keys | bus logic
 * no config | no data | output workbook presence | system
 * no config | no data | command line help
 * no config | no data | wiki documentation
